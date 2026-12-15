@@ -1,0 +1,65 @@
+package io.sentry.protocol;
+
+import io.sentry.ILogger;
+import io.sentry.l2;
+import io.sentry.n3;
+import java.util.Arrays;
+import java.util.concurrent.ConcurrentHashMap;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes2.dex */
+public final class q implements l2 {
+    public String A;
+    public String B;
+    public Boolean C;
+    public ConcurrentHashMap D;
+    public String x;
+    public String y;
+    public String z;
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj != null && q.class == obj.getClass()) {
+            q qVar = (q) obj;
+            if (io.sentry.util.c.i(this.x, qVar.x) && io.sentry.util.c.i(this.y, qVar.y) && io.sentry.util.c.i(this.z, qVar.z) && io.sentry.util.c.i(this.A, qVar.A) && io.sentry.util.c.i(this.B, qVar.B) && io.sentry.util.c.i(this.C, qVar.C)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{this.x, this.y, this.z, this.A, this.B, this.C});
+    }
+
+    public final void serialize(n3 n3Var, ILogger iLogger) {
+        n3Var.l();
+        if (this.x != null) {
+            n3Var.y("name").d(this.x);
+        }
+        if (this.y != null) {
+            n3Var.y("version").d(this.y);
+        }
+        if (this.z != null) {
+            n3Var.y("raw_description").d(this.z);
+        }
+        if (this.A != null) {
+            n3Var.y("build").d(this.A);
+        }
+        if (this.B != null) {
+            n3Var.y("kernel_version").d(this.B);
+        }
+        if (this.C != null) {
+            n3Var.y("rooted").w(this.C);
+        }
+        ConcurrentHashMap concurrentHashMap = this.D;
+        if (concurrentHashMap != null) {
+            for (String str : concurrentHashMap.keySet()) {
+                io.sentry.e.a(this.D, str, n3Var, str, iLogger);
+            }
+        }
+        n3Var.j();
+    }
+}

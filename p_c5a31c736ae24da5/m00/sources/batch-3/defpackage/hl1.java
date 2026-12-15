@@ -1,0 +1,37 @@
+package defpackage;
+
+import expo.modules.filesystem.DownloadTaskOptions;
+import expo.modules.kotlin.records.Field;
+import java.util.Map;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes.dex */
+public final class hl1 implements dz4 {
+    public static final zy4 a;
+
+    static {
+        hl1 hl1Var = new hl1();
+        er1 er1Var = er1.x;
+        s58[] s58VarArr = {new s58(by4.class, 24, er1Var)};
+        s58[] s58VarArr2 = {new s58(Field.class, 24, er1Var)};
+        fz4 fz4Var = kz4.i;
+        a = new zy4(DownloadTaskOptions.class, s58VarArr, new cz4[]{new cz4("headers", mz4.x, s58VarArr2, kz4.b(Map.class, true, hl0.T(fz4Var, fz4Var)), 0, hl1Var)}, un2.c);
+    }
+
+    public final Object __pika$PropertyGet(Object obj, int i) {
+        if (i == 0) {
+            obj.getClass();
+            return ((DownloadTaskOptions) obj).getHeaders();
+        }
+        jf4.k(String.valueOf(i));
+        return null;
+    }
+
+    public final void __pika$PropertySet(Object obj, int i, Object obj2) {
+        if (i == 0) {
+            ((DownloadTaskOptions) obj).setHeaders((Map) obj2);
+        } else {
+            jf4.k(String.valueOf(i));
+        }
+    }
+}

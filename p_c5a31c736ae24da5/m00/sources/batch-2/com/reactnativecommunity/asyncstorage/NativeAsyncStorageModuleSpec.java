@@ -1,0 +1,40 @@
+package com.reactnativecommunity.asyncstorage;
+
+import com.facebook.react.bridge.Callback;
+import com.facebook.react.bridge.ReactApplicationContext;
+import com.facebook.react.bridge.ReactContextBaseJavaModule;
+import com.facebook.react.bridge.ReactMethod;
+import com.facebook.react.bridge.ReadableArray;
+import com.facebook.react.turbomodule.core.interfaces.TurboModule;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes.dex */
+public abstract class NativeAsyncStorageModuleSpec extends ReactContextBaseJavaModule implements TurboModule {
+    public static final String NAME = "RNCAsyncStorage";
+
+    public NativeAsyncStorageModuleSpec(ReactApplicationContext reactApplicationContext) {
+        super(reactApplicationContext);
+    }
+
+    @ReactMethod
+    public abstract void clear(Callback callback);
+
+    @ReactMethod
+    public abstract void getAllKeys(Callback callback);
+
+    public String getName() {
+        return "RNCAsyncStorage";
+    }
+
+    @ReactMethod
+    public abstract void multiGet(ReadableArray readableArray, Callback callback);
+
+    @ReactMethod
+    public abstract void multiMerge(ReadableArray readableArray, Callback callback);
+
+    @ReactMethod
+    public abstract void multiRemove(ReadableArray readableArray, Callback callback);
+
+    @ReactMethod
+    public abstract void multiSet(ReadableArray readableArray, Callback callback);
+}

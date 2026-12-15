@@ -1,0 +1,103 @@
+package defpackage;
+
+import java.util.Set;
+import kotlin.Pair;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes2.dex */
+public abstract class xx4 {
+    public static final vi4 a;
+    public static final vi4 b;
+    public static final vi4 c;
+    public static final vi4 d;
+    public static final vi4 e;
+    public static final vi4 f;
+    public static final vi4 g;
+    public static final vi4 h;
+    public static final vi4 i;
+    public static final vi4 j;
+    public static final vi4 k;
+    public static final vi4 l;
+    public static final wz5 m;
+    public static final vi4 n;
+    public static final vi4 o;
+    public static final vi4 p;
+    public static final vi4 q;
+    public static final Set r;
+    public static final Set s;
+    public static final Set t;
+
+    static {
+        vi4 vi4VarE = vi4.e("getValue");
+        a = vi4VarE;
+        vi4 vi4VarE2 = vi4.e("setValue");
+        b = vi4VarE2;
+        vi4 vi4VarE3 = vi4.e("provideDelegate");
+        c = vi4VarE3;
+        vi4 vi4VarE4 = vi4.e("equals");
+        d = vi4VarE4;
+        vi4.e("hashCode");
+        vi4 vi4VarE5 = vi4.e("compareTo");
+        e = vi4VarE5;
+        vi4 vi4VarE6 = vi4.e("contains");
+        f = vi4VarE6;
+        g = vi4.e("invoke");
+        h = vi4.e("iterator");
+        i = vi4.e("get");
+        vi4 vi4VarE7 = vi4.e("set");
+        j = vi4VarE7;
+        k = vi4.e("next");
+        l = vi4.e("hasNext");
+        vi4.e("toString");
+        m = new wz5("component\\d+");
+        vi4 vi4VarE8 = vi4.e("and");
+        vi4 vi4VarE9 = vi4.e("or");
+        vi4 vi4VarE10 = vi4.e("xor");
+        vi4 vi4VarE11 = vi4.e("inv");
+        vi4 vi4VarE12 = vi4.e("shl");
+        vi4 vi4VarE13 = vi4.e("shr");
+        vi4 vi4VarE14 = vi4.e("ushr");
+        vi4 vi4VarE15 = vi4.e("inc");
+        n = vi4VarE15;
+        vi4 vi4VarE16 = vi4.e("dec");
+        o = vi4VarE16;
+        vi4 vi4VarE17 = vi4.e("plus");
+        vi4 vi4VarE18 = vi4.e("minus");
+        vi4 vi4VarE19 = vi4.e("not");
+        vi4 vi4VarE20 = vi4.e("unaryMinus");
+        vi4 vi4VarE21 = vi4.e("unaryPlus");
+        vi4 vi4VarE22 = vi4.e("times");
+        vi4 vi4VarE23 = vi4.e("div");
+        vi4 vi4VarE24 = vi4.e("rem");
+        vi4 vi4VarE25 = vi4.e("rangeTo");
+        p = vi4VarE25;
+        vi4 vi4VarE26 = vi4.e("rangeUntil");
+        q = vi4VarE26;
+        vi4 vi4VarE27 = vi4.e("timesAssign");
+        vi4 vi4VarE28 = vi4.e("divAssign");
+        vi4 vi4VarE29 = vi4.e("remAssign");
+        vi4 vi4VarE30 = vi4.e("plusAssign");
+        vi4 vi4VarE31 = vi4.e("minusAssign");
+        vi4 vi4VarE32 = vi4.e("toDouble");
+        vi4 vi4VarE33 = vi4.e("toFloat");
+        vi4 vi4VarE34 = vi4.e("toLong");
+        vi4 vi4VarE35 = vi4.e("toInt");
+        vi4 vi4VarE36 = vi4.e("toChar");
+        vi4 vi4VarE37 = vi4.e("toShort");
+        vi4 vi4VarE38 = vi4.e("toByte");
+        zk.z0(new vi4[]{vi4VarE15, vi4VarE16, vi4VarE21, vi4VarE20, vi4VarE19, vi4VarE11});
+        r = zk.z0(new vi4[]{vi4VarE21, vi4VarE20, vi4VarE19, vi4VarE11});
+        Set setZ0 = zk.z0(new vi4[]{vi4VarE22, vi4VarE17, vi4VarE18, vi4VarE23, vi4VarE24, vi4VarE25, vi4VarE26});
+        s = setZ0;
+        zk.z0(new vi4[]{vi4VarE22, vi4VarE17, vi4VarE18, vi4VarE23, vi4VarE24});
+        Set setZ1 = zk.z0(new vi4[]{vi4VarE8, vi4VarE9, vi4VarE10, vi4VarE11, vi4VarE12, vi4VarE13, vi4VarE14});
+        zk.z0(new vi4[]{vi4VarE8, vi4VarE9, vi4VarE10, vi4VarE12, vi4VarE13, vi4VarE14});
+        ml6.G(ml6.G(setZ0, setZ1), zk.z0(new vi4[]{vi4VarE4, vi4VarE6, vi4VarE5}));
+        Set setZ2 = zk.z0(new vi4[]{vi4VarE27, vi4VarE28, vi4VarE29, vi4VarE30, vi4VarE31});
+        t = setZ2;
+        zk.z0(new vi4[]{vi4VarE, vi4VarE2, vi4VarE3});
+        ml6.G(ml6.O(vi4VarE7), setZ2);
+        zk.z0(new vi4[]{vi4VarE32, vi4VarE33, vi4VarE34, vi4VarE35, vi4VarE37, vi4VarE38, vi4VarE36});
+        x14.U(new Pair(vi4VarE15, "++"), new Pair(vi4VarE16, "--"), new Pair(vi4VarE21, "+"), new Pair(vi4VarE20, "-"), new Pair(vi4VarE19, "!"), new Pair(vi4VarE22, "*"), new Pair(vi4VarE17, "+"), new Pair(vi4VarE18, "-"), new Pair(vi4VarE23, "/"), new Pair(vi4VarE24, "%"), new Pair(vi4VarE25, ".."), new Pair(vi4VarE26, "..<"));
+    }
+}

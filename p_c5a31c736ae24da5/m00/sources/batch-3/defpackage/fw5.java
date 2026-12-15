@@ -1,0 +1,43 @@
+package defpackage;
+
+import expo.modules.audio.RecordOptions;
+import expo.modules.kotlin.records.Field;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes.dex */
+public final class fw5 implements dz4 {
+    public static final zy4 a;
+
+    static {
+        fw5 fw5Var = new fw5();
+        er1 er1Var = er1.x;
+        s58[] s58VarArr = {new s58(by4.class, 24, er1Var)};
+        s58[] s58VarArr2 = {new s58(Field.class, 24, er1Var)};
+        fz4 fz4Var = kz4.h;
+        mz4 mz4Var = mz4.x;
+        a = new zy4(RecordOptions.class, s58VarArr, new cz4[]{new cz4("atTime", mz4Var, s58VarArr2, fz4Var, 0, fw5Var), new cz4("forDuration", mz4Var, new s58[]{new s58(Field.class, 24, er1Var)}, fz4Var, 1, fw5Var)}, un2.c);
+    }
+
+    public final Object __pika$PropertyGet(Object obj, int i) {
+        if (i == 0) {
+            obj.getClass();
+            return ((RecordOptions) obj).getAtTime();
+        }
+        if (i == 1) {
+            obj.getClass();
+            return ((RecordOptions) obj).getForDuration();
+        }
+        jf4.k(String.valueOf(i));
+        return null;
+    }
+
+    public final void __pika$PropertySet(Object obj, int i, Object obj2) {
+        if (i == 0) {
+            ((RecordOptions) obj).atTime = (Double) obj2;
+        } else if (i != 1) {
+            jf4.k(String.valueOf(i));
+        } else {
+            ((RecordOptions) obj).forDuration = (Double) obj2;
+        }
+    }
+}

@@ -1,0 +1,31 @@
+package defpackage;
+
+import java.io.File;
+import java.io.FileOutputStream;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes.dex */
+public final /* synthetic */ class zi0 implements pj2 {
+    public final /* synthetic */ int x;
+    public final /* synthetic */ File y;
+
+    public /* synthetic */ zi0(File file, int i) {
+        this.x = i;
+        this.y = file;
+    }
+
+    public final Object invoke() {
+        int i = this.x;
+        File file = this.y;
+        switch (i) {
+            case 0:
+                return new FileOutputStream(file, false);
+            default:
+                File parentFile = file.getParentFile();
+                if (parentFile != null) {
+                    parentFile.mkdirs();
+                }
+                return Boolean.valueOf(file.createNewFile());
+        }
+    }
+}

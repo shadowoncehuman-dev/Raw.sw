@@ -1,0 +1,69 @@
+package defpackage;
+
+import android.view.View;
+import com.facebook.react.bridge.Dynamic;
+import com.facebook.react.bridge.ReadableArray;
+
+/* JADX INFO: compiled from: r8-map-id-1d9d534dbe6d4aa5fcc39cd75f1c4f7e5b48e72142a4ff2bffee0d275048948d */
+/* JADX INFO: loaded from: /data/user/0/com.apktools.app.decompile/cache/managed/decompile/jadx-temp/session-0/classes.dex */
+public interface qk5 extends jx7 {
+    void setClipPath(View view, String str);
+
+    void setClipRule(View view, int i);
+
+    void setColor(View view, Integer num);
+
+    void setDisplay(View view, String str);
+
+    void setFill(View view, Dynamic dynamic);
+
+    void setFillOpacity(View view, float f);
+
+    void setFillRule(View view, int i);
+
+    void setFilter(View view, String str);
+
+    void setMarkerEnd(View view, String str);
+
+    void setMarkerMid(View view, String str);
+
+    void setMarkerStart(View view, String str);
+
+    void setMask(View view, String str);
+
+    void setMatrix(View view, ReadableArray readableArray);
+
+    void setName(View view, String str);
+
+    void setPointerEvents(View view, String str);
+
+    void setPropList(View view, ReadableArray readableArray);
+
+    void setResponsible(View view, boolean z);
+
+    void setStroke(View view, Dynamic dynamic);
+
+    void setStrokeDasharray(View view, Dynamic dynamic);
+
+    void setStrokeDashoffset(View view, float f);
+
+    void setStrokeLinecap(View view, int i);
+
+    void setStrokeLinejoin(View view, int i);
+
+    void setStrokeMiterlimit(View view, float f);
+
+    void setStrokeOpacity(View view, float f);
+
+    void setStrokeWidth(View view, Dynamic dynamic);
+
+    void setVectorEffect(View view, int i);
+
+    void setX1(View view, Dynamic dynamic);
+
+    void setX2(View view, Dynamic dynamic);
+
+    void setY1(View view, Dynamic dynamic);
+
+    void setY2(View view, Dynamic dynamic);
+}
